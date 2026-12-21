@@ -14,7 +14,8 @@ Growth, ops and product at [devnors](https://www.devnors.com/), a legal AI start
 
 ### Working on
 
-[![gazebox](https://github-stats-extended.vercel.app/api/pin/?username=zsq4228&repo=gazebox&theme=transparent)](https://github.com/zsq4228/gazebox)
+<a href="https://github.com/DevnorsAI/devnors-data-python"><img src="https://github-stats-extended.vercel.app/api/pin/?username=DevnorsAI&repo=devnors-data-python&theme=transparent&description_lines_count=2" alt="devnors-data-python"></a>
+<a href="https://github.com/zsq4228/gazebox"><img src="https://github-stats-extended.vercel.app/api/pin/?username=zsq4228&repo=gazebox&theme=transparent&description_lines_count=2" alt="gazebox"></a>
 
 ### Quotations
 
