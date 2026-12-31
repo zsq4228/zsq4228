@@ -18,42 +18,7 @@ Devnors Data：给 AI agent 查数据用的接口，裁判文书、法条、企�
 
 [![gazebox](https://github-stats-extended.vercel.app/api/pin/?username=zsq4228&repo=gazebox&theme=transparent)](https://github.com/zsq4228/gazebox)
 
-### Quotations
 
-<details>
-<summary>Click to expand</summary>
-
-> 登上顶峰的斗争本身足以充实人的心灵。应当想象西西弗是幸福的。
->
-> The struggle itself toward the heights is enough to fill a man's heart. One must imagine Sisyphus happy.
->
-> Albert Camus, [_The Myth of Sisyphus_](https://en.wikipedia.org/wiki/The_Myth_of_Sisyphus)
-
-> 人虽然能够做他所想要做的，但不能要他所想要的。
->
-> Man can do what he wills, but he cannot will what he wills.
->
-> Arthur Schopenhauer, [_On the Freedom of the Will_](https://en.wikipedia.org/wiki/On_the_Freedom_of_the_Will)
-
-> 人除了他自己造就的东西之外，什么都不是。
->
-> Man is nothing else but that which he makes of himself.
->
-> Jean-Paul Sartre, [_Existentialism Is a Humanism_](https://en.wikipedia.org/wiki/Existentialism_Is_a_Humanism)
-
-> 完美不是无可增添，而是无可删减。
->
-> Perfection is achieved, not when there is nothing more to add, but when there is nothing left to take away.
->
-> Antoine de Saint-Exupéry, [_Wind, Sand and Stars_](https://en.wikipedia.org/wiki/Wind,_Sand_and_Stars)
-
-> “耶路撒冷值什么？”　“什么都不值。”……“又是一切。”
->
-> "What is Jerusalem worth?" "Nothing." … "Everything."
->
-> [_Kingdom of Heaven_](https://en.wikipedia.org/wiki/Kingdom_of_Heaven_(film))
-
-</details>
 
 ### Statistics
 
@@ -86,7 +51,6 @@ Devnors Data：给 AI agent 查数据用的接口，裁判文书、法条、企�
 - [MediaPipe](https://github.com/google-ai-edge/mediapipe) - gazebox 的视线追踪用的它。
 - [Freefall](https://github.com/walidboulanouar/freefall)
 - [Qt for Python](https://doc.qt.io/qtforpython-6/)
-- 带我入行的人。你知道是你。
 
 </details>
 
